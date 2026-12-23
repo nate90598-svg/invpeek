@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "invpeek",
+  "version": "1.0.0",
+  "name": "InvPeek",
+  "environment": "client",
+  "entrypoints": { "client": ["invpeek.InvPeekClient"] },
+  "depends": { "minecraft": "1.21.11", "fabric-api": "*" }
+}
